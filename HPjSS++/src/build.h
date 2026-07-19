@@ -1,0 +1,4 @@
+#define BUILD_TIME "20-12-2007 22:31:32"
+#define BUILD_NUMBER 5
+#define BUILD_FLAGS "-g -O -DDEBUG -DSIP_TRACING -DUDP_USE_SIGNALS"
+#define SERVER_LINE "HPjSS++ 0.99beta " __DATE__ " " __TIME__

@@ -1,0 +1,8 @@
+#include "StdAfx.h"
+#include "DnsResolver.h"
+
+namespace SIP {
+namespace impl {
+namespace DNS {
+
+}}}	// SIP/DNS

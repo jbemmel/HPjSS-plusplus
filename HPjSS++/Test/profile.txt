@@ -1,0 +1,564 @@
+Flat profile:
+
+Each sample counts as 0.01 seconds.
+  %   cumulative   self              self     total           
+ time   seconds   seconds    calls  us/call  us/call  name    
+ 57.37      3.19     3.19  1000001     3.19     5.40  SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&)
+ 12.59      3.89     0.70  8000008     0.09     0.10  SIP::Header::initMulti(SIP::impl::RxContext&)
+  5.94      4.22     0.33 24000024     0.01     0.01  SIP::Header::operator new(unsigned int, SIP::SIPMessage&)
+  5.85      4.54     0.33 24000024     0.01     0.01  SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*)
+  3.42      4.74     0.19 24000024     0.01     0.01  SIP::Header::skipWS(char const*)
+  2.70      4.88     0.15 16000016     0.01     0.02  SIP::Header::init(SIP::impl::RxContext&, char const*)
+  1.26      4.96     0.07  2000002     0.03     0.22  SIP::impl::SIPParser::parseContact(SIP::impl::RxContext&, char const*, char const*)
+  1.26      5.03     0.07  1000001     0.07     0.07  SIP::SIPMessage::getFirstHeader(SIP::TOKEN) const
+  1.08      5.08     0.06  1000001     0.06     0.10  SIP::impl::SIPParser::parseCallID(SIP::impl::RxContext&, char const*, char const*)
+  0.90      5.13     0.05  2000002     0.02     0.15  SIP::impl::SIPParser::parseRoute(SIP::impl::RxContext&, char const*, char const*)
+  0.90      5.18     0.05  1000001     0.05     0.09  SIP::impl::SIPParser::parseSupported(SIP::impl::RxContext&, char const*, char const*)
+  0.72      5.22     0.04  1000001     0.04     0.08  SIP::impl::SIPParser::parseContentLength(SIP::impl::RxContext&, char const*, char const*)
+  0.72      5.26     0.04                             SIP::Header::Header(SIP::TOKEN, util::string const&)
+  0.54      5.29     0.03  1000001     0.03     0.03  SIP::impl::RxContext::RxContext(util::string const&)
+  0.54      5.33     0.03  1000001     0.03     0.07  SIP::impl::SIPParser::parseTo(SIP::impl::RxContext&, char const*, char const*)
+  0.45      5.35     0.03  1000001     0.02     0.07  SIP::impl::SIPParser::parseFrom(SIP::impl::RxContext&, char const*, char const*)
+  0.36      5.37     0.02  1000001     0.02     0.02  SIP::SIPMessage::SIPMessage(SIP::impl::RxContext&, SIP::Header&)
+  0.36      5.39     0.02  1000001     0.02     0.06  SIP::impl::SIPParser::parseUserAgent(SIP::impl::RxContext&, char const*, char const*)
+  0.36      5.41     0.02  1000001     0.02     0.06  SIP::impl::SIPParser::parseContentType(SIP::impl::RxContext&, char const*, char const*)
+  0.36      5.43     0.02  1000001     0.02     0.14  SIP::impl::SIPParser::parseP_AssertedIdentity(SIP::impl::RxContext&, char const*, char const*)
+  0.36      5.45     0.02  1000001     0.02     0.06  SIP::impl::SIPParser::parseCSeq(SIP::impl::RxContext&, char const*, char const*)
+  0.27      5.46     0.01  2000002     0.01     0.13  SIP::impl::SIPParser::parseVia(SIP::impl::RxContext&, char const*, char const*)
+  0.27      5.48     0.01  1000001     0.01     0.06  SIP::impl::SIPParser::parseMaxForwards(SIP::impl::RxContext&, char const*, char const*)
+  0.27      5.50     0.01  1000001     0.01     0.06  SIP::impl::SIPParser::parseAcceptLanguage(SIP::impl::RxContext&, char const*, char const*)
+  0.18      5.50     0.01  1000001     0.01     0.05  SIP::impl::SIPParser::parseSubject(SIP::impl::RxContext&, char const*, char const*)
+  0.18      5.51     0.01  1000001     0.01     0.05  SIP::impl::SIPParser::parseP_ChargingVector(SIP::impl::RxContext&, char const*, char const*)
+  0.18      5.53     0.01  1000001     0.01     0.05  SIP::impl::SIPParser::parseRequestDisposition(SIP::impl::RxContext&, char const*, char const*)
+  0.18      5.54     0.01                             doParse()
+  0.09      5.54     0.01  1000001     0.00     0.01  SIP::RequestLine::RequestLine(SIP::impl::RxContext&, SIP::TOKEN, char const*)
+  0.09      5.54     0.01  1000001     0.00     0.05  SIP::impl::SIPParser::parseAllow(SIP::impl::RxContext&, char const*, char const*)
+  0.09      5.55     0.01  1000001     0.00     0.00  SIP::Header::Header(SIP::TOKEN, char const*, SIP::impl::RxContext&)
+  0.09      5.55     0.01                             SIP::RequestLine::RequestLine(SIP::TOKEN, SIP::URI const&)
+  0.09      5.56     0.01                             SIP::impl::SIPParser::parseDiversion(SIP::impl::RxContext&, char const*, char const*)
+  0.00      5.56     0.00  1000001     0.00     0.00  SIP::SIPMessage::convert(SIP::TOKEN)
+  0.00      5.56     0.00  1000001     0.00     0.03  SIP::SIPRequest::SIPRequest(SIP::TOKEN, SIP::impl::RxContext&, char const*)
+  0.00      5.56     0.00  1000001     0.00     0.00  SIP::impl::RxContext::~RxContext()
+  0.00      5.56     0.00  1000001     0.00     0.04  SIP::impl::SIPParser::parsePrivacy(SIP::impl::RxContext&, char const*, char const*)
+  0.00      5.56     0.00  1000001     0.00     0.04  SIP::impl::SIPParser::parseAcceptEncoding(SIP::impl::RxContext&, char const*, char const*)
+  0.00      5.56     0.00  1000001     0.00     0.00  __gcc_deregister_frame
+  0.00      5.56     0.00      725     0.00     0.00  SIP::impl::HeaderParser::newTable(unsigned int&)
+  0.00      5.56     0.00      103     0.00     0.00  SIP::impl::HeaderParser::put(util::string const&, SIP::TOKEN)
+  0.00      5.56     0.00       10     0.00     0.00  SIP::impl::Scan::setAlphaNumeric(bool*)
+  0.00      5.56     0.00        5     0.00     0.00  SIP::impl::Scan::setUnreserved(bool*)
+  0.00      5.56     0.00        5     0.00     0.00  SIP::impl::Scan::setMark(bool*)
+  0.00      5.56     0.00        2     0.00     0.00  SIP::impl::SIPStackImpl::nextRandom()
+  0.00      5.56     0.00        2     0.00     0.00  SIP::impl::Scan::setToken(bool*)
+  0.00      5.56     0.00        2     0.00     0.00  util::TimerFactory::stop()
+  0.00      5.56     0.00        1     0.00     0.00  SIP::impl::HeaderParser::initialize()
+  0.00      5.56     0.00        1     0.00     0.00  SIP::impl::Scan::setURIchar(bool*)
+  0.00      5.56     0.00        1     0.00     0.00  SIP::impl::Scan::setPassword(bool*)
+  0.00      5.56     0.00        1     0.00     0.00  SIP::impl::Scan::setReserved(bool*)
+  0.00      5.56     0.00        1     0.00     0.00  SIP::impl::Scan::setPhoneDigitHex(bool*)
+  0.00      5.56     0.00        1     0.00     0.00  SIP::impl::Scan::setURISchemechar(bool*)
+  0.00      5.56     0.00        1     0.00     0.00  SIP::impl::Scan::setURIHNameValuechar(bool*)
+  0.00      5.56     0.00        1     0.00     0.00  SIP::impl::Scan::setURIPNameValuechar(bool*)
+  0.00      5.56     0.00        1     0.00     0.00  SIP::impl::Scan::setUser(bool*)
+  0.00      5.56     0.00        1     0.00     0.00  SIP::impl::Scan::setWord(bool*)
+  0.00      5.56     0.00        1     0.00     0.00  SIP::impl::Scan::Scan()
+  0.00      5.56     0.00        1     0.00     0.00  SIP::impl::SIPParser::initialize(bool)
+
+ %         the percentage of the total running time of the
+time       program used by this function.
+
+cumulative a running sum of the number of seconds accounted
+ seconds   for by this function and those listed above it.
+
+ self      the number of seconds accounted for by this
+seconds    function alone.  This is the major sort for this
+           listing.
+
+calls      the number of times this function was invoked, if
+           this function is profiled, else blank.
+ 
+ self      the average number of milliseconds spent in this
+ms/call    function per call, if this function is profiled,
+	   else blank.
+
+ total     the average number of milliseconds spent in this
+ms/call    function and its descendents per call, if this 
+	   function is profiled, else blank.
+
+name       the name of the function.  This is the minor sort
+           for this listing. The index shows the location of
+	   the function in the gprof listing. If the index is
+	   in parenthesis it shows where it would appear in
+	   the gprof listing if it were to be printed.
+
+		     Call graph (explanation follows)
+
+
+granularity: each sample hit covers 4 byte(s) for 0.18% of 5.56 seconds
+
+index % time    self  children    called     name
+                                                 <spontaneous>
+[1]     99.1    0.01    5.50                 doParse() [1]
+                3.19    2.21 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+                0.07    0.00 1000001/1000001     SIP::SIPMessage::getFirstHeader(SIP::TOKEN) const [16]
+                0.03    0.00 1000001/1000001     SIP::impl::RxContext::RxContext(util::string const&) [31]
+                0.00    0.00 1000001/1000001     SIP::impl::RxContext::~RxContext() [39]
+-----------------------------------------------
+                3.19    2.21 1000001/1000001     doParse() [1]
+[2]     97.1    3.19    2.21 1000001         SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+                0.07    0.37 2000002/2000002     SIP::impl::SIPParser::parseContact(SIP::impl::RxContext&, char const*, char const*) [4]
+                0.05    0.25 2000002/2000002     SIP::impl::SIPParser::parseRoute(SIP::impl::RxContext&, char const*, char const*) [7]
+                0.01    0.25 2000002/2000002     SIP::impl::SIPParser::parseVia(SIP::impl::RxContext&, char const*, char const*) [9]
+                0.02    0.12 1000001/1000001     SIP::impl::SIPParser::parseP_AssertedIdentity(SIP::impl::RxContext&, char const*, char const*) [11]
+                0.06    0.04 1000001/1000001     SIP::impl::SIPParser::parseCallID(SIP::impl::RxContext&, char const*, char const*) [12]
+                0.05    0.04 1000001/1000001     SIP::impl::SIPParser::parseSupported(SIP::impl::RxContext&, char const*, char const*) [13]
+                0.04    0.04 1000001/1000001     SIP::impl::SIPParser::parseContentLength(SIP::impl::RxContext&, char const*, char const*) [14]
+                0.03    0.04 1000001/1000001     SIP::impl::SIPParser::parseTo(SIP::impl::RxContext&, char const*, char const*) [15]
+                0.03    0.04 1000001/1000001     SIP::impl::SIPParser::parseFrom(SIP::impl::RxContext&, char const*, char const*) [17]
+                0.02    0.04 1000001/1000001     SIP::impl::SIPParser::parseUserAgent(SIP::impl::RxContext&, char const*, char const*) [18]
+                0.02    0.04 1000001/1000001     SIP::impl::SIPParser::parseContentType(SIP::impl::RxContext&, char const*, char const*) [19]
+                0.02    0.04 1000001/1000001     SIP::impl::SIPParser::parseCSeq(SIP::impl::RxContext&, char const*, char const*) [20]
+                0.01    0.04 1000001/1000001     SIP::impl::SIPParser::parseAcceptLanguage(SIP::impl::RxContext&, char const*, char const*) [22]
+                0.01    0.04 1000001/1000001     SIP::impl::SIPParser::parseMaxForwards(SIP::impl::RxContext&, char const*, char const*) [21]
+                0.01    0.04 1000001/1000001     SIP::impl::SIPParser::parseSubject(SIP::impl::RxContext&, char const*, char const*) [23]
+                0.01    0.04 1000001/1000001     SIP::impl::SIPParser::parseP_ChargingVector(SIP::impl::RxContext&, char const*, char const*) [24]
+                0.01    0.04 1000001/1000001     SIP::impl::SIPParser::parseRequestDisposition(SIP::impl::RxContext&, char const*, char const*) [25]
+                0.01    0.04 1000001/1000001     SIP::impl::SIPParser::parseAllow(SIP::impl::RxContext&, char const*, char const*) [26]
+                0.00    0.04 1000001/1000001     SIP::impl::SIPParser::parseAcceptEncoding(SIP::impl::RxContext&, char const*, char const*) [28]
+                0.00    0.04 1000001/1000001     SIP::impl::SIPParser::parsePrivacy(SIP::impl::RxContext&, char const*, char const*) [27]
+                0.00    0.03 1000001/1000001     SIP::SIPRequest::SIPRequest(SIP::TOKEN, SIP::impl::RxContext&, char const*) [30]
+-----------------------------------------------
+                0.09    0.01 1000001/8000008     SIP::impl::SIPParser::parseP_AssertedIdentity(SIP::impl::RxContext&, char const*, char const*) [11]
+                0.17    0.02 2000002/8000008     SIP::impl::SIPParser::parseVia(SIP::impl::RxContext&, char const*, char const*) [9]
+                0.17    0.02 2000002/8000008     SIP::impl::SIPParser::parseRoute(SIP::impl::RxContext&, char const*, char const*) [7]
+                0.26    0.02 3000003/8000008     SIP::impl::SIPParser::parseContact(SIP::impl::RxContext&, char const*, char const*) [4]
+[3]     13.7    0.70    0.06 8000008         SIP::Header::initMulti(SIP::impl::RxContext&) [3]
+                0.06    0.00 8000008/24000024     SIP::Header::skipWS(char const*) [10]
+-----------------------------------------------
+                0.07    0.37 2000002/2000002     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[4]      7.9    0.07    0.37 2000002         SIP::impl::SIPParser::parseContact(SIP::impl::RxContext&, char const*, char const*) [4]
+                0.26    0.02 3000003/8000008     SIP::Header::initMulti(SIP::impl::RxContext&) [3]
+                0.04    0.00 3000003/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.04    0.00 3000003/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseAcceptEncoding(SIP::impl::RxContext&, char const*, char const*) [28]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseAcceptLanguage(SIP::impl::RxContext&, char const*, char const*) [22]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseAllow(SIP::impl::RxContext&, char const*, char const*) [26]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseContentType(SIP::impl::RxContext&, char const*, char const*) [19]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseSubject(SIP::impl::RxContext&, char const*, char const*) [23]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseSupported(SIP::impl::RxContext&, char const*, char const*) [13]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseUserAgent(SIP::impl::RxContext&, char const*, char const*) [18]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parsePrivacy(SIP::impl::RxContext&, char const*, char const*) [27]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseP_ChargingVector(SIP::impl::RxContext&, char const*, char const*) [24]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseRequestDisposition(SIP::impl::RxContext&, char const*, char const*) [25]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseP_AssertedIdentity(SIP::impl::RxContext&, char const*, char const*) [11]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseTo(SIP::impl::RxContext&, char const*, char const*) [15]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseMaxForwards(SIP::impl::RxContext&, char const*, char const*) [21]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseFrom(SIP::impl::RxContext&, char const*, char const*) [17]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseCSeq(SIP::impl::RxContext&, char const*, char const*) [20]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseContentLength(SIP::impl::RxContext&, char const*, char const*) [14]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseCallID(SIP::impl::RxContext&, char const*, char const*) [12]
+                0.03    0.00 2000002/24000024     SIP::impl::SIPParser::parseVia(SIP::impl::RxContext&, char const*, char const*) [9]
+                0.03    0.00 2000002/24000024     SIP::impl::SIPParser::parseRoute(SIP::impl::RxContext&, char const*, char const*) [7]
+                0.04    0.00 3000003/24000024     SIP::impl::SIPParser::parseContact(SIP::impl::RxContext&, char const*, char const*) [4]
+[5]      5.9    0.33    0.00 24000024         SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+-----------------------------------------------
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseAcceptEncoding(SIP::impl::RxContext&, char const*, char const*) [28]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseAcceptLanguage(SIP::impl::RxContext&, char const*, char const*) [22]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseAllow(SIP::impl::RxContext&, char const*, char const*) [26]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseContentType(SIP::impl::RxContext&, char const*, char const*) [19]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseSubject(SIP::impl::RxContext&, char const*, char const*) [23]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseSupported(SIP::impl::RxContext&, char const*, char const*) [13]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseUserAgent(SIP::impl::RxContext&, char const*, char const*) [18]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parsePrivacy(SIP::impl::RxContext&, char const*, char const*) [27]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseP_ChargingVector(SIP::impl::RxContext&, char const*, char const*) [24]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseRequestDisposition(SIP::impl::RxContext&, char const*, char const*) [25]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseP_AssertedIdentity(SIP::impl::RxContext&, char const*, char const*) [11]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseTo(SIP::impl::RxContext&, char const*, char const*) [15]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseMaxForwards(SIP::impl::RxContext&, char const*, char const*) [21]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseFrom(SIP::impl::RxContext&, char const*, char const*) [17]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseCSeq(SIP::impl::RxContext&, char const*, char const*) [20]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseContentLength(SIP::impl::RxContext&, char const*, char const*) [14]
+                0.01    0.00 1000001/24000024     SIP::impl::SIPParser::parseCallID(SIP::impl::RxContext&, char const*, char const*) [12]
+                0.03    0.00 2000002/24000024     SIP::impl::SIPParser::parseVia(SIP::impl::RxContext&, char const*, char const*) [9]
+                0.03    0.00 2000002/24000024     SIP::impl::SIPParser::parseRoute(SIP::impl::RxContext&, char const*, char const*) [7]
+                0.04    0.00 3000003/24000024     SIP::impl::SIPParser::parseContact(SIP::impl::RxContext&, char const*, char const*) [4]
+[6]      5.8    0.32    0.00 24000024         SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.05    0.25 2000002/2000002     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[7]      5.3    0.05    0.25 2000002         SIP::impl::SIPParser::parseRoute(SIP::impl::RxContext&, char const*, char const*) [7]
+                0.17    0.02 2000002/8000008     SIP::Header::initMulti(SIP::impl::RxContext&) [3]
+                0.03    0.00 2000002/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.03    0.00 2000002/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parseAcceptEncoding(SIP::impl::RxContext&, char const*, char const*) [28]
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parseAcceptLanguage(SIP::impl::RxContext&, char const*, char const*) [22]
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parseAllow(SIP::impl::RxContext&, char const*, char const*) [26]
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parseContentType(SIP::impl::RxContext&, char const*, char const*) [19]
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parseSubject(SIP::impl::RxContext&, char const*, char const*) [23]
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parseSupported(SIP::impl::RxContext&, char const*, char const*) [13]
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parseUserAgent(SIP::impl::RxContext&, char const*, char const*) [18]
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parsePrivacy(SIP::impl::RxContext&, char const*, char const*) [27]
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parseP_ChargingVector(SIP::impl::RxContext&, char const*, char const*) [24]
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parseRequestDisposition(SIP::impl::RxContext&, char const*, char const*) [25]
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parseTo(SIP::impl::RxContext&, char const*, char const*) [15]
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parseMaxForwards(SIP::impl::RxContext&, char const*, char const*) [21]
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parseFrom(SIP::impl::RxContext&, char const*, char const*) [17]
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parseCSeq(SIP::impl::RxContext&, char const*, char const*) [20]
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parseContentLength(SIP::impl::RxContext&, char const*, char const*) [14]
+                0.01    0.01 1000001/16000016     SIP::impl::SIPParser::parseCallID(SIP::impl::RxContext&, char const*, char const*) [12]
+[8]      5.0    0.15    0.13 16000016         SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.13    0.00 16000016/24000024     SIP::Header::skipWS(char const*) [10]
+-----------------------------------------------
+                0.01    0.25 2000002/2000002     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[9]      4.7    0.01    0.25 2000002         SIP::impl::SIPParser::parseVia(SIP::impl::RxContext&, char const*, char const*) [9]
+                0.17    0.02 2000002/8000008     SIP::Header::initMulti(SIP::impl::RxContext&) [3]
+                0.03    0.00 2000002/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.03    0.00 2000002/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.06    0.00 8000008/24000024     SIP::Header::initMulti(SIP::impl::RxContext&) [3]
+                0.13    0.00 16000016/24000024     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+[10]     3.4    0.19    0.00 24000024         SIP::Header::skipWS(char const*) [10]
+-----------------------------------------------
+                0.02    0.12 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[11]     2.6    0.02    0.12 1000001         SIP::impl::SIPParser::parseP_AssertedIdentity(SIP::impl::RxContext&, char const*, char const*) [11]
+                0.09    0.01 1000001/8000008     SIP::Header::initMulti(SIP::impl::RxContext&) [3]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.06    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[12]     1.9    0.06    0.04 1000001         SIP::impl::SIPParser::parseCallID(SIP::impl::RxContext&, char const*, char const*) [12]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.05    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[13]     1.7    0.05    0.04 1000001         SIP::impl::SIPParser::parseSupported(SIP::impl::RxContext&, char const*, char const*) [13]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.04    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[14]     1.5    0.04    0.04 1000001         SIP::impl::SIPParser::parseContentLength(SIP::impl::RxContext&, char const*, char const*) [14]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.03    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[15]     1.3    0.03    0.04 1000001         SIP::impl::SIPParser::parseTo(SIP::impl::RxContext&, char const*, char const*) [15]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.07    0.00 1000001/1000001     doParse() [1]
+[16]     1.3    0.07    0.00 1000001         SIP::SIPMessage::getFirstHeader(SIP::TOKEN) const [16]
+-----------------------------------------------
+                0.03    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[17]     1.3    0.03    0.04 1000001         SIP::impl::SIPParser::parseFrom(SIP::impl::RxContext&, char const*, char const*) [17]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.02    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[18]     1.2    0.02    0.04 1000001         SIP::impl::SIPParser::parseUserAgent(SIP::impl::RxContext&, char const*, char const*) [18]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.02    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[19]     1.2    0.02    0.04 1000001         SIP::impl::SIPParser::parseContentType(SIP::impl::RxContext&, char const*, char const*) [19]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.02    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[20]     1.2    0.02    0.04 1000001         SIP::impl::SIPParser::parseCSeq(SIP::impl::RxContext&, char const*, char const*) [20]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.01    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[21]     1.1    0.01    0.04 1000001         SIP::impl::SIPParser::parseMaxForwards(SIP::impl::RxContext&, char const*, char const*) [21]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.01    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[22]     1.1    0.01    0.04 1000001         SIP::impl::SIPParser::parseAcceptLanguage(SIP::impl::RxContext&, char const*, char const*) [22]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.01    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[23]     1.0    0.01    0.04 1000001         SIP::impl::SIPParser::parseSubject(SIP::impl::RxContext&, char const*, char const*) [23]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.01    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[24]     1.0    0.01    0.04 1000001         SIP::impl::SIPParser::parseP_ChargingVector(SIP::impl::RxContext&, char const*, char const*) [24]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.01    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[25]     1.0    0.01    0.04 1000001         SIP::impl::SIPParser::parseRequestDisposition(SIP::impl::RxContext&, char const*, char const*) [25]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.01    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[26]     0.9    0.01    0.04 1000001         SIP::impl::SIPParser::parseAllow(SIP::impl::RxContext&, char const*, char const*) [26]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.00    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[27]     0.8    0.00    0.04 1000001         SIP::impl::SIPParser::parsePrivacy(SIP::impl::RxContext&, char const*, char const*) [27]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                0.00    0.04 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[28]     0.8    0.00    0.04 1000001         SIP::impl::SIPParser::parseAcceptEncoding(SIP::impl::RxContext&, char const*, char const*) [28]
+                0.01    0.01 1000001/16000016     SIP::Header::init(SIP::impl::RxContext&, char const*) [8]
+                0.01    0.00 1000001/24000024     SIP::Header::operator new(unsigned int, SIP::SIPMessage&) [5]
+                0.01    0.00 1000001/24000024     SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*) [6]
+-----------------------------------------------
+                                                 <spontaneous>
+[29]     0.7    0.04    0.00                 SIP::Header::Header(SIP::TOKEN, util::string const&) [29]
+-----------------------------------------------
+                0.00    0.03 1000001/1000001     SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [2]
+[30]     0.5    0.00    0.03 1000001         SIP::SIPRequest::SIPRequest(SIP::TOKEN, SIP::impl::RxContext&, char const*) [30]
+                0.02    0.00 1000001/1000001     SIP::SIPMessage::SIPMessage(SIP::impl::RxContext&, SIP::Header&) [32]
+                0.01    0.01 1000001/1000001     SIP::RequestLine::RequestLine(SIP::impl::RxContext&, SIP::TOKEN, char const*) [33]
+                0.00    0.00 1000001/1000001     SIP::SIPMessage::convert(SIP::TOKEN) [38]
+-----------------------------------------------
+                0.03    0.00 1000001/1000001     doParse() [1]
+[31]     0.5    0.03    0.00 1000001         SIP::impl::RxContext::RxContext(util::string const&) [31]
+-----------------------------------------------
+                0.02    0.00 1000001/1000001     SIP::SIPRequest::SIPRequest(SIP::TOKEN, SIP::impl::RxContext&, char const*) [30]
+[32]     0.4    0.02    0.00 1000001         SIP::SIPMessage::SIPMessage(SIP::impl::RxContext&, SIP::Header&) [32]
+-----------------------------------------------
+                0.01    0.01 1000001/1000001     SIP::SIPRequest::SIPRequest(SIP::TOKEN, SIP::impl::RxContext&, char const*) [30]
+[33]     0.2    0.01    0.01 1000001         SIP::RequestLine::RequestLine(SIP::impl::RxContext&, SIP::TOKEN, char const*) [33]
+                0.01    0.00 1000001/1000001     SIP::Header::Header(SIP::TOKEN, char const*, SIP::impl::RxContext&) [34]
+-----------------------------------------------
+                0.01    0.00 1000001/1000001     SIP::RequestLine::RequestLine(SIP::impl::RxContext&, SIP::TOKEN, char const*) [33]
+[34]     0.1    0.01    0.00 1000001         SIP::Header::Header(SIP::TOKEN, char const*, SIP::impl::RxContext&) [34]
+-----------------------------------------------
+                                                 <spontaneous>
+[35]     0.1    0.01    0.00                 SIP::RequestLine::RequestLine(SIP::TOKEN, SIP::URI const&) [35]
+-----------------------------------------------
+                                                 <spontaneous>
+[36]     0.1    0.01    0.00                 SIP::impl::SIPParser::parseDiversion(SIP::impl::RxContext&, char const*, char const*) [36]
+-----------------------------------------------
+                0.00    0.00 1000001/1000001     SIP::SIPRequest::SIPRequest(SIP::TOKEN, SIP::impl::RxContext&, char const*) [30]
+[38]     0.0    0.00    0.00 1000001         SIP::SIPMessage::convert(SIP::TOKEN) [38]
+-----------------------------------------------
+                0.00    0.00 1000001/1000001     doParse() [1]
+[39]     0.0    0.00    0.00 1000001         SIP::impl::RxContext::~RxContext() [39]
+-----------------------------------------------
+                0.00    0.00 1000001/1000001     main [1193]
+[40]     0.0    0.00    0.00 1000001         __gcc_deregister_frame [40]
+-----------------------------------------------
+                0.00    0.00       1/725         SIP::impl::HeaderParser::initialize() [49]
+                0.00    0.00     724/725         _fu50___ZNSs4_Rep20_S_empty_rep_storageE [1104]
+[41]     0.0    0.00    0.00     725         SIP::impl::HeaderParser::newTable(unsigned int&) [41]
+-----------------------------------------------
+                0.00    0.00     103/103         SIP::impl::SIPParser::initialize(bool) [60]
+[42]     0.0    0.00    0.00     103         SIP::impl::HeaderParser::put(util::string const&, SIP::TOKEN) [42]
+-----------------------------------------------
+                0.00    0.00       1/10          SIP::impl::Scan::setURISchemechar(bool*) [54]
+                0.00    0.00       2/10          SIP::impl::Scan::setToken(bool*) [47]
+                0.00    0.00       2/10          SIP::impl::Scan::Scan() [59]
+                0.00    0.00       5/10          SIP::impl::Scan::setUnreserved(bool*) [44]
+[43]     0.0    0.00    0.00      10         SIP::impl::Scan::setAlphaNumeric(bool*) [43]
+-----------------------------------------------
+                0.00    0.00       1/5           SIP::impl::Scan::setURIHNameValuechar(bool*) [55]
+                0.00    0.00       1/5           SIP::impl::Scan::setURIPNameValuechar(bool*) [56]
+                0.00    0.00       1/5           SIP::impl::Scan::setURIchar(bool*) [50]
+                0.00    0.00       1/5           SIP::impl::Scan::setUser(bool*) [57]
+                0.00    0.00       1/5           SIP::impl::Scan::setPassword(bool*) [51]
+[44]     0.0    0.00    0.00       5         SIP::impl::Scan::setUnreserved(bool*) [44]
+                0.00    0.00       5/10          SIP::impl::Scan::setAlphaNumeric(bool*) [43]
+                0.00    0.00       5/5           SIP::impl::Scan::setMark(bool*) [45]
+-----------------------------------------------
+                0.00    0.00       5/5           SIP::impl::Scan::setUnreserved(bool*) [44]
+[45]     0.0    0.00    0.00       5         SIP::impl::Scan::setMark(bool*) [45]
+-----------------------------------------------
+                0.00    0.00       1/2           global constructors keyed to SIP::impl::TransactionState::istmask [85]
+                0.00    0.00       1/2           global destructors keyed to SIP::impl::TransactionState::istmask [78]
+[46]     0.0    0.00    0.00       2         SIP::impl::SIPStackImpl::nextRandom() [46]
+-----------------------------------------------
+                0.00    0.00       1/2           SIP::impl::Scan::setWord(bool*) [58]
+                0.00    0.00       1/2           SIP::impl::Scan::Scan() [59]
+[47]     0.0    0.00    0.00       2         SIP::impl::Scan::setToken(bool*) [47]
+                0.00    0.00       2/10          SIP::impl::Scan::setAlphaNumeric(bool*) [43]
+-----------------------------------------------
+                0.00    0.00       1/2           global constructors keyed to SIP::impl::ConnectionTable::mask [83]
+                0.00    0.00       1/2           global destructors keyed to SIP::impl::ConnectionTable::mask [77]
+[48]     0.0    0.00    0.00       2         util::TimerFactory::stop() [48]
+-----------------------------------------------
+                0.00    0.00       1/1           SIP::impl::SIPParser::initialize(bool) [60]
+[49]     0.0    0.00    0.00       1         SIP::impl::HeaderParser::initialize() [49]
+                0.00    0.00       1/725         SIP::impl::HeaderParser::newTable(unsigned int&) [41]
+-----------------------------------------------
+                0.00    0.00       1/1           SIP::impl::Scan::Scan() [59]
+[50]     0.0    0.00    0.00       1         SIP::impl::Scan::setURIchar(bool*) [50]
+                0.00    0.00       1/1           SIP::impl::Scan::setReserved(bool*) [52]
+                0.00    0.00       1/5           SIP::impl::Scan::setUnreserved(bool*) [44]
+-----------------------------------------------
+                0.00    0.00       1/1           SIP::impl::Scan::Scan() [59]
+[51]     0.0    0.00    0.00       1         SIP::impl::Scan::setPassword(bool*) [51]
+                0.00    0.00       1/5           SIP::impl::Scan::setUnreserved(bool*) [44]
+-----------------------------------------------
+                0.00    0.00       1/1           SIP::impl::Scan::setURIchar(bool*) [50]
+[52]     0.0    0.00    0.00       1         SIP::impl::Scan::setReserved(bool*) [52]
+-----------------------------------------------
+                0.00    0.00       1/1           SIP::impl::Scan::Scan() [59]
+[53]     0.0    0.00    0.00       1         SIP::impl::Scan::setPhoneDigitHex(bool*) [53]
+-----------------------------------------------
+                0.00    0.00       1/1           SIP::impl::Scan::Scan() [59]
+[54]     0.0    0.00    0.00       1         SIP::impl::Scan::setURISchemechar(bool*) [54]
+                0.00    0.00       1/10          SIP::impl::Scan::setAlphaNumeric(bool*) [43]
+-----------------------------------------------
+                0.00    0.00       1/1           SIP::impl::Scan::Scan() [59]
+[55]     0.0    0.00    0.00       1         SIP::impl::Scan::setURIHNameValuechar(bool*) [55]
+                0.00    0.00       1/5           SIP::impl::Scan::setUnreserved(bool*) [44]
+-----------------------------------------------
+                0.00    0.00       1/1           SIP::impl::Scan::Scan() [59]
+[56]     0.0    0.00    0.00       1         SIP::impl::Scan::setURIPNameValuechar(bool*) [56]
+                0.00    0.00       1/5           SIP::impl::Scan::setUnreserved(bool*) [44]
+-----------------------------------------------
+                0.00    0.00       1/1           SIP::impl::Scan::Scan() [59]
+[57]     0.0    0.00    0.00       1         SIP::impl::Scan::setUser(bool*) [57]
+                0.00    0.00       1/5           SIP::impl::Scan::setUnreserved(bool*) [44]
+-----------------------------------------------
+                0.00    0.00       1/1           SIP::impl::Scan::Scan() [59]
+[58]     0.0    0.00    0.00       1         SIP::impl::Scan::setWord(bool*) [58]
+                0.00    0.00       1/2           SIP::impl::Scan::setToken(bool*) [47]
+-----------------------------------------------
+                0.00    0.00       1/1           global constructors keyed to SIP::impl::Scan::instance [87]
+[59]     0.0    0.00    0.00       1         SIP::impl::Scan::Scan() [59]
+                0.00    0.00       2/10          SIP::impl::Scan::setAlphaNumeric(bool*) [43]
+                0.00    0.00       1/2           SIP::impl::Scan::setToken(bool*) [47]
+                0.00    0.00       1/1           SIP::impl::Scan::setWord(bool*) [58]
+                0.00    0.00       1/1           SIP::impl::Scan::setURIPNameValuechar(bool*) [56]
+                0.00    0.00       1/1           SIP::impl::Scan::setURIHNameValuechar(bool*) [55]
+                0.00    0.00       1/1           SIP::impl::Scan::setURIchar(bool*) [50]
+                0.00    0.00       1/1           SIP::impl::Scan::setURISchemechar(bool*) [54]
+                0.00    0.00       1/1           SIP::impl::Scan::setUser(bool*) [57]
+                0.00    0.00       1/1           SIP::impl::Scan::setPassword(bool*) [51]
+                0.00    0.00       1/1           SIP::impl::Scan::setPhoneDigitHex(bool*) [53]
+-----------------------------------------------
+                0.00    0.00       1/1           main [1193]
+[60]     0.0    0.00    0.00       1         SIP::impl::SIPParser::initialize(bool) [60]
+                0.00    0.00     103/103         SIP::impl::HeaderParser::put(util::string const&, SIP::TOKEN) [42]
+                0.00    0.00       1/1           SIP::impl::HeaderParser::initialize() [49]
+-----------------------------------------------
+
+ This table describes the call tree of the program, and was sorted by
+ the total amount of time spent in each function and its children.
+
+ Each entry in this table consists of several lines.  The line with the
+ index number at the left hand margin lists the current function.
+ The lines above it list the functions that called this function,
+ and the lines below it list the functions this one called.
+ This line lists:
+     index	A unique number given to each element of the table.
+		Index numbers are sorted numerically.
+		The index number is printed next to every function name so
+		it is easier to look up where the function in the table.
+
+     % time	This is the percentage of the `total' time that was spent
+		in this function and its children.  Note that due to
+		different viewpoints, functions excluded by options, etc,
+		these numbers will NOT add up to 100%.
+
+     self	This is the total amount of time spent in this function.
+
+     children	This is the total amount of time propagated into this
+		function by its children.
+
+     called	This is the number of times the function was called.
+		If the function called itself recursively, the number
+		only includes non-recursive calls, and is followed by
+		a `+' and the number of recursive calls.
+
+     name	The name of the current function.  The index number is
+		printed after it.  If the function is a member of a
+		cycle, the cycle number is printed between the
+		function's name and the index number.
+
+
+ For the function's parents, the fields have the following meanings:
+
+     self	This is the amount of time that was propagated directly
+		from the function into this parent.
+
+     children	This is the amount of time that was propagated from
+		the function's children into this parent.
+
+     called	This is the number of times this parent called the
+		function `/' the total number of times the function
+		was called.  Recursive calls to the function are not
+		included in the number after the `/'.
+
+     name	This is the name of the parent.  The parent's index
+		number is printed after it.  If the parent is a
+		member of a cycle, the cycle number is printed between
+		the name and the index number.
+
+ If the parents of the function cannot be determined, the word
+ `<spontaneous>' is printed in the `name' field, and all the other
+ fields are blank.
+
+ For the function's children, the fields have the following meanings:
+
+     self	This is the amount of time that was propagated directly
+		from the child into the function.
+
+     children	This is the amount of time that was propagated from the
+		child's children to the function.
+
+     called	This is the number of times the function called
+		this child `/' the total number of times the child
+		was called.  Recursive calls by the child are not
+		listed in the number after the `/'.
+
+     name	This is the name of the child.  The child's index
+		number is printed after it.  If the child is a
+		member of a cycle, the cycle number is printed
+		between the name and the index number.
+
+ If there are any cycles (circles) in the call graph, there is an
+ entry for the cycle-as-a-whole.  This entry shows who called the
+ cycle (as parents) and the members of the cycle (as children.)
+ The `+' recursive calls entry shows the number of function calls that
+ were internal to the cycle, and the calls entry for each member shows,
+ for that member, how many times it was called from other members of
+ the cycle.
+
+
+Index by function name
+
+   [1] doParse()              [57] SIP::impl::Scan::setUser(bool*) [28] SIP::impl::SIPParser::parseAcceptEncoding(SIP::impl::RxContext&, char const*, char const*)
+  [38] SIP::SIPMessage::convert(SIP::TOKEN) [58] SIP::impl::Scan::setWord(bool*) [22] SIP::impl::SIPParser::parseAcceptLanguage(SIP::impl::RxContext&, char const*, char const*)
+  [32] SIP::SIPMessage::SIPMessage(SIP::impl::RxContext&, SIP::Header&) [47] SIP::impl::Scan::setToken(bool*) [24] SIP::impl::SIPParser::parseP_ChargingVector(SIP::impl::RxContext&, char const*, char const*)
+  [30] SIP::SIPRequest::SIPRequest(SIP::TOKEN, SIP::impl::RxContext&, char const*) [59] SIP::impl::Scan::Scan() [11] SIP::impl::SIPParser::parseP_AssertedIdentity(SIP::impl::RxContext&, char const*, char const*)
+  [33] SIP::RequestLine::RequestLine(SIP::impl::RxContext&, SIP::TOKEN, char const*) [31] SIP::impl::RxContext::RxContext(util::string const&) [25] SIP::impl::SIPParser::parseRequestDisposition(SIP::impl::RxContext&, char const*, char const*)
+  [35] SIP::RequestLine::RequestLine(SIP::TOKEN, SIP::URI const&) [39] SIP::impl::RxContext::~RxContext() [15] SIP::impl::SIPParser::parseTo(SIP::impl::RxContext&, char const*, char const*)
+  [49] SIP::impl::HeaderParser::initialize() [60] SIP::impl::SIPParser::initialize(bool) [9] SIP::impl::SIPParser::parseVia(SIP::impl::RxContext&, char const*, char const*)
+  [42] SIP::impl::HeaderParser::put(util::string const&, SIP::TOKEN) [26] SIP::impl::SIPParser::parseAllow(SIP::impl::RxContext&, char const*, char const*) [20] SIP::impl::SIPParser::parseCSeq(SIP::impl::RxContext&, char const*, char const*)
+  [41] SIP::impl::HeaderParser::newTable(unsigned int&) [7] SIP::impl::SIPParser::parseRoute(SIP::impl::RxContext&, char const*, char const*) [17] SIP::impl::SIPParser::parseFrom(SIP::impl::RxContext&, char const*, char const*)
+  [46] SIP::impl::SIPStackImpl::nextRandom() [12] SIP::impl::SIPParser::parseCallID(SIP::impl::RxContext&, char const*, char const*) [8] SIP::Header::init(SIP::impl::RxContext&, char const*)
+  [50] SIP::impl::Scan::setURIchar(bool*) [4] SIP::impl::SIPParser::parseContact(SIP::impl::RxContext&, char const*, char const*) [10] SIP::Header::skipWS(char const*)
+  [51] SIP::impl::Scan::setPassword(bool*) [2] SIP::impl::SIPParser::parseMessage(SIP::impl::RxContext&) [3] SIP::Header::initMulti(SIP::impl::RxContext&)
+  [52] SIP::impl::Scan::setReserved(bool*) [27] SIP::impl::SIPParser::parsePrivacy(SIP::impl::RxContext&, char const*, char const*) [29] SIP::Header::Header(SIP::TOKEN, util::string const&)
+  [44] SIP::impl::Scan::setUnreserved(bool*) [23] SIP::impl::SIPParser::parseSubject(SIP::impl::RxContext&, char const*, char const*) [34] SIP::Header::Header(SIP::TOKEN, char const*, SIP::impl::RxContext&)
+  [43] SIP::impl::Scan::setAlphaNumeric(bool*) [36] SIP::impl::SIPParser::parseDiversion(SIP::impl::RxContext&, char const*, char const*) [6] SIP::Header::Header(SIP::TOKEN, SIP::impl::RxContext&, char const*)
+  [53] SIP::impl::Scan::setPhoneDigitHex(bool*) [13] SIP::impl::SIPParser::parseSupported(SIP::impl::RxContext&, char const*, char const*) [5] SIP::Header::operator new(unsigned int, SIP::SIPMessage&)
+  [54] SIP::impl::Scan::setURISchemechar(bool*) [18] SIP::impl::SIPParser::parseUserAgent(SIP::impl::RxContext&, char const*, char const*) [48] util::TimerFactory::stop()
+  [55] SIP::impl::Scan::setURIHNameValuechar(bool*) [19] SIP::impl::SIPParser::parseContentType(SIP::impl::RxContext&, char const*, char const*) [16] SIP::SIPMessage::getFirstHeader(SIP::TOKEN) const
+  [56] SIP::impl::Scan::setURIPNameValuechar(bool*) [21] SIP::impl::SIPParser::parseMaxForwards(SIP::impl::RxContext&, char const*, char const*) [40] __gcc_deregister_frame
+  [45] SIP::impl::Scan::setMark(bool*) [14] SIP::impl::SIPParser::parseContentLength(SIP::impl::RxContext&, char const*, char const*)

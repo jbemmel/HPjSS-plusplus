@@ -1,0 +1,8 @@
+TODO:
+
+- separate parsing of methods and headers
+- Header::serialize if not fit, should not return 0 (eg empty Subject is valid)
+- Header( string& serialized ) constructor: dont include the header name
+- Retransmission of large 2xx ACK for TCP
+- priority queue for requests
+- stack / listeningpoint configuration structure with parameters

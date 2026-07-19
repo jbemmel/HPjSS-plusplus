@@ -1,0 +1,38 @@
+Analysis of potential RACE conditions in HPjSS++
+
+Idea: model possible events as a grammar, see if a fault condition can be derived through rewriting
+
+e.g.
+
+RX_REQUEST => ALLOC_TX TX_REQUEST
+
+TX_REQUEST => SET_RETRANS_TIMER SET_TIMEOUT_TIMER *( RX_provisional_RESPONSE | RX_ok_RESPONSE | RX_error_RESPONSE )
+
+RX_provisional_RESPONSE => [REF_TX]
+
+RX_ok_RESPONSE => [FREE_TX]
+
+RX_error_RESPONSE => [REF_TX] [TX_ACK]
+
+SET_RETRANS_TIMER => [RETRANSMISSION_TIMER]
+
+SET_TIMEOUT_TIMER => [TIMEOUT_TIMER]
+
+RETRANSMISSION_TIMER => [REF_TX TX_REQUEST]
+
+TIMEOUT_TIMER => [FREE_TX]
+
+
+and then show that the sequence (always starts with *RX_REQUEST)
+
+RX_REQUEST FREE_TX REF_TX
+
+can be derived as a consequence of a sequence of events (in reverse):
+
+RX_REQUEST FREE_TX REF_TX
+RX_REQUEST TIMEOUT_TIMER RX_error_RESPONSE
+RX_REQUEST (SET_TIMEOUT_TIMER RX_error_RESPONSE)
+RX_REQUEST TX_REQUEST
+
+in words, this is possible if the FREE_TX upon timeout timer is not protected against the RACE condition
+of receiving an error response
